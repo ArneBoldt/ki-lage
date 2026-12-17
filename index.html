@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#131b2b">
+<meta name="color-scheme" content="dark">
+<title>KI-Lage</title>
+<link rel="preload" href="fonts/instrument-sans-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="anmeldung" class="anmeldung" hidden>
+  <form id="login-form">
+    <h1>KI-Lage</h1>
+    <label>E-Mail <input type="email" id="login-mail" autocomplete="username" required></label>
+    <label>Passwort <input type="password" id="login-pw" autocomplete="current-password" required></label>
+    <button type="submit" class="knopf voll">Anmelden</button>
+    <p id="login-fehler" class="fehler" hidden></p>
+  </form>
+</div>
+
+<div id="app" class="rahmen" hidden>
+  <header class="tagesleiste">
+    <span class="marke">KI-Lage</span>
+    <div class="tag">
+      <button id="tag-zurueck" aria-label="Vorherige Ausgabe">‹</button>
+      <strong id="datum"></strong>
+      <button id="tag-vor" aria-label="Nächste Ausgabe">›</button>
+    </div>
+    <span class="kopf" id="kopf"></span>
+    <span class="fortschritt"><span id="gelesen-text"></span><span class="balken"><i id="balken"></i></span></span>
+  </header>
+
+  <nav class="register" aria-label="Bereiche">
+    <div id="register"></div>
+    <div class="register-fuss">
+      <button id="pw-aendern">Passwort ändern</button>
+      <button id="abmelden">Abmelden</button>
+    </div>
+  </nav>
+  <section class="liste" id="liste" aria-label="Einträge"></section>
+  <main class="lesen" id="lesen"></main>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
